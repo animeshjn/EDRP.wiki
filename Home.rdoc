@@ -1,0 +1,372 @@
+Education Resource Planning
+A Project report Submitted to
+CHHATTISGARH SWAMI VIVEKANAND TECHNICAL UNIVERSITY, BHILAI (India)
+For   fulfillment of the award of degree
+BACHELOR   OF ENGINEERING
+In
+Computer Science and Engineering
+Under Guidance of
+Prof. Siddhartha Choubey
+Senior Associate Professor
+Department of Computer Science & Engineering
+SSTC, SSGI (FET) Bhilai 
+
+
+Faculty of Engineering & Technology (CSE)
+SHRI SHANKARACHARYA GROUP OF INSTITUTIONS
+BHILAI (C.G.)
+Session: 2010-2014
+
+
+                                    DECLARATION
+
+
+We undersigned solemnly declared that the report of the project work entitled “Education Resource Planning (EDRP)” is based on our own work carried out during the course of our study under the supervision of  Prof. Siddhartha Choubey.
+  We assert that the statements made and conclusions drawn are an outcome of the project work. We further declare that to the best of our knowledge and belief the report does not contain any part of any work which has been submitted for the award of our other degree/diploma/certificate in this university/deemed University of India or any other university.
+
+
+
+
+
+
+
+Prof. Siddhartha Choubey                                         Shashank Soni (3142210083) Department of Computer Science & Engg.  		   Ujjawal Gayakwad (3142210099) SSTC, SSGI (FET) BHILAI.                          		         Animesh Jain (3142210106)                                   
+                                   
+CERTIFICATE OF THE SUPERVISOR
+
+This is to certify that the report of the project entitled “Education Resource Planning” is a record of work carried out by Shashank Soni, Ujjawal Gayakwad and Animesh Jain bearing Roll no.:3142210083, 3142210099 and 3142210106 under my guidance and supervision for the award of degree in Bachelor of Engineering in Computer Science & Engineering of Chhattisgarh Swami Vivekananda Technical University, Bhilai (C.G.) and India.
+                   To the best of my knowledge the report
+i)	Embodies the work of the candidate themself.
+                   ii) Has duly been completed,
+                   iii) Fulfills the requirement of the Ordinance relating to the BE degree of the                   university
+                   iv) Is up to the desired standard both in respect of contents and language for being referred to the examiners.     
+ ____________________                                                                 ____________________
+(Signature of the H.O.D)                                                             (Signature of the Supervisor) 
+Prof. SAMTA GAJBHIYE                                                          Prof. Siddhartha Choubey
+Sr. Associate Professor                                                                Sr. Associate Professor
+FET (CSE)                                                                                     FET (CSE)
+SSGI, BHILAI                                                                               SSGI, BHILAI
+Forwarded to Chhattisgarh Swami Vivekananda Technical University, Bhilai
+__________________    
+(Signature of the Director/Principal) 
+
+
+CERTIFICATE BY THE EXAMINERS
+
+The project entitled “Education Resource Planning” submitted by Shashank Soni, Ujjawal Gayakwad and Shreyas Jaltare bearing Roll no.:3142210083, 3142210099,3142210128  has been examined by the undersigned as a part of the examination and is hereby recommended  for the award of the Degree of Bachelor in Engineering degree in Computer Science & Engineering of Chhattisgarh Swami Vivekananda Technical University, Bhilai.
+
+
+
+
+
+___________________                                                                     ___________________
+Internal Examiner                                                                            External Examiner
+Date:                                                                                                  Date:
+
+
+
+
+
+ACKNOWLEDGEMENT
+We find ourselves lacking in expression for extending our profound sense of respect and deepest gratitude to our project guide Prof. Siddhartha Choubey, Department of Computer Science Engineering, FET (CSE), SSGI, BHILAI under whose precise guidance and gracious encouragement we had the privilege to work
+ Had it not been for her incredible help coupled with valuable suggestions, relentless efforts and constructive criticism, this would never have become an interesting task.  Moreover, his optimum attitude, vision and appreciation was such as to give impetus to our own thoughts and understandings, making us believe that, all that was accomplished was of our own efforts for which we will ever remain indebted to her.
+  Our sincere thanks to Prof. SAMTA GAJBHIYE Head, Department of Computer Science & Engineering FET (CSE), SSGI, BHILAI for providing us with all the other resources by us for accomplishing the various tasks associated with the project work. We are also indebted to them for their outmost co-operation and continued interest in the shaping of this project.
+ Lastly, we feel immensely moved in expressing our indebtedness to our revered parents whose sacrifice, guidance and blessings helped us to complete the work.
+
+                                                                                                       
+                                                                                                              
+                                                                                                       
+
+ABSTRACT
+
+Educational Resource Planning (EDRP) is a resource planning application for an educational institute. It is an application that can be used to automate the management and planning of resources. The project report describes the Android Application developed for the EDRP website of our college. 
+The Application consists of 7 modules which can be beneficial for students and officials by easing out various processes. The modules implemented in the Android Application are
+
+
+•	Personal Information
+•	Attendance
+•	Class Test Marks
+•	Dues and Notifications
+•	Library Book Search
+•	Library Transactions
+•	Accounts
+
+Each of these modules is designed in detail and contains information about each student. A student can login using his Enrollment No. and his unique password and get access to all the information concerning him with just a click of a button and thus decentralizing and easing the data management process.
+
+
+
+
+
+
+
+
+
+Table of Contents                                                     PAGE NO.
+
+
+1. Introduction                                                                                       8
+2. Problem Identification                                                                      9
+3. Designing of Project                                                                          10-19
+      3.1 Methodology                                                                              10-13
+       3.2 Software Development Life Cycle Model                             14-16
+       3.3 System Study and Analysis                                                      16-17
+       3.4 Use Case Diagram                                                                      18
+       3.5 Activity Diagram                                                                         19
+4. Results and Discussion	                                                                       20-23
+5. Conclusion and Scope for Future work                                            24                 6. Bibliography and References                                                             25
+	
+
+
+
+
+
+CHAPTER-1
+INTRODUCTION
+
+
+
+
+Education Resource Planning (EDRP) is a system to automate the management and planning of resources of an educational institute. The Educational Resource Planning website of a college provides a student information about current information about the institute and his personal information by creating a dedicated account for everyone and thus eleminating the need for physical presence and making the information available through internet.
+The EDRP Android Application takes the most frequenty used modules of the website and intigrates into an android application which makes the retreival of information easier than having to always use a computer to visit the website.
+The system has separate interfaces for students, teachers and college management.
+    
+	 
+                                                   
+
+
+	
+CHAPTER-2
+PROBLEM STATEMENT
+                                    
+ The central research problem is to ascertain what factors should be taken into account during the design and development of this project. The problem statement faced during the design and development of this project is transferring of the required document form client to server side with total security of data. Also we intend to provide mobility and better interface to users with just a click of a button.
+
+
+
+
+
+
+
+
+
+
+
+
+
+CHAPTER-3
+DESIGNING OF PROJECT
+3.1 Methodology
+ A methodology was developed based upon a combination of the available literature and the experiences of one of the authors, who is actively involved with the development of Web-sites. The following section presents the stages of the methodology.
+
+3.11 Analysis     
+Phase One is concerned with the development of a Web strategy and an analysis of how a Web-site may achieve this strategy. This Phase aims to reduce these risks by setting in place some strategic goals and objectives, and then designing a system to achieve them.
+
+           => Development of a Web Strategy
+The developed strategy is to be realised in a Strategic Planning Document which outlines three core elements that describe the goals of the site. These elements are useful for guiding the rest of the development process.
+We identifies these elements as:
+• A well-defined statement of where the organization wishes to be.
+• An assessment of where the organization is now.
+• A brief implementation plan of how to get from the "now" to the "where".
+                                               This step is iterative as the strategy set out by management may have unrealistic goals 
+
+          =>Defining Objectives
+Once the web strategy has been agreed upon and a Strategic Planning Document has been produced, the ways in which the development will achieve these goals can now be identified. At this stage, the Web developer is fully involved with the running of the project and should be aware of the current Internet and Web technologies in order to fulfil these objectives effectively. The output from this stage is an Objectives Document that outlines the objectives of the site along with any other factors that may enable the developers to assess the viability of the site post-implementation.
+
+=>Objectives Analysis
+ During this step the objectives described above, together with the available resources, are analysed in order to ascertain to what extent they are achievable. This analysis can be sub-divided into six tasks, which are as follows:
+• Technology Analysis - identification of all technological components and tools required to construct and support the site.
+• Information Analysis - identification of any information that the user requires, whether static (Web page) or dynamic (fed "live" from a database server).
+• Skills analysis - identification of all the differing skill sets required to complete the project
+• User Analysis - identification of all intended users of the site. This is a much more complex process than with traditional IS development as the range of users, and technologies used by the users, may vary considerably.
+• Cost Analysis - an estimated cost for the development of the site is calculated, or an estimate of what is achievable with a predefined budget.
+• Risk Analysis - an analysis of any major risks involved with the development of the site.
+
+Once this analysis has been completed a more refined set of objectives can be documented. Any objectives that cannot presently be satisfied are documented in a Wish List that forms part of the Objectives Document. This will later form part of the iterative process during the next cycle of the methodology.
+
+ 3.12 Design
+ Once the analysis phase has been completed, the development process can move on to the design phase, which is driven by the Objectives Document. As Websites grow incrementally, many of which are lacking in terms of good design architecture, the site can quickly become unmanageable. The site should be designed with the knowledge that it is likely to have sections and processes added to it during its lifetime as requirements change and new technologies emerge. The methodology takes account of this through the process of iteration.
+
+=> Design
+The design of the Web-site can be broken down into two main tasks:
+
+• Information Design, this may be as simple as designing a set of hyper-linked Web pages, or it may involve the design of a database or CGI (Common Gateway Interface) script to cope with more complex data structures or processes.
+• Graphic Design, whereby the "look and feel" of the application is designed for its intended audience. Screen layout, colours, images and animations etc. are all designed during this step. 
+
+The output of Step One is a detailed Design Document that describes the structure of the Web-site, the data structures of any databases that require development, and the functions of any CGI scripts required.
+
+=> Design Testing
+Testing during the early stages of development is far more cost effective than testing the coded software [21; 16], and so for this reason the design is now tested to discover any inconsistencies or faults. This involves testing the Website design against the goals and objectives described in the initial three steps outlined above, in order to ascertain whether the system can acceptably produce the information required by the user.
+The two steps within Phase Two are iterative and the output is a refined Design Document. There is also an iteration loop between Phases One and Two since it would be far too complex or expensive to design a system to fulfil the objectives described in the Objectives Document, then Phase One will be revisited to re-assess these objectives. Any objectives removed from the Objectives Document will be added to the Wish List.
+
+ 3.13 Generation
+Phase Three of the methodology is focused around the generation of the Web-site and is driven by the Design
+Document.
+
+=>Resource Selection
+All the resources for the development of the site, such as hardware, software, communications links and the necessary personnel, will be selected during this step. A number of different applications and servers may need to be integrated, so the technical specifications should be examined to ensure compatibility.
+
+=> Design Review
+During Step Two, the Design Document from Phase Two is compared with the available resources from the previous step to ensure the design can be achieved with the resources selected. If incompatibilities are found, the Design Phase and Resource Selection are reviewed. This is an iterative process, and if problems arise, Phase One can be re-visited.
+
+=>Code Generation & Installation
+The coding step sees the generation of all of the software connected with the site and its installation onto relevant Web servers. This may just involve simply posting the site onto a Web server, but it could also involve more complex tasks, such as database connections.
+
+=> Testing
+Testing is one of the most complex and difficult areas of any Web project. It is even more complex than with a traditional IS, since Web applications are often developed for a wide group of users (often unknown) in different technological environments. The Web-site must be tested against as many of these environments and combinations of technologies as possible in order to maximise the potential audience.
+
+ 3.14 Implementation
+The Implementation Phase is ongoing and runs throughout the lifecycle of the Web-site. This is probably the simplest, yet arguably one of the most important phases. To ensure a constant supply of visitors that wish to return, a site's presence must be felt and the content must be of perceived value.
+
+=> Implementation
+To fully implement the Web-site, its target audience must be aware of its presence. During this phase the site should be registered with the major search engines, along with any other promotion methods such as notifying relevant newsgroups, the printing of the Web-site domain address on stationery, business cards, etc.
+
+
+
+=>Maintenance
+As Quintas [22: 86] highlights ‘in the case of software, continuous interactive design and redesign is the norm’. With web sites in particular, many are in a constant state of maintenance with new entries being added on an almost daily basis. As the site grows, the cost of maintenance will increase significantly. The information presented on a
+Web-site must be timely. For this reason it is essential that the site is monitored regularly to ensure that information and links, particularly external links, are up-to-date.
+
+=>Objectives Review
+There is an ongoing process for Web developers’ to assess new technologies as they become available. These can be assessed with respect to the objectives outlined in Phase One, particularly any objectives that were unable to be implemented at that time and were documented in the Wish List. A reiteration of the whole process can then begin to implement any new features and increment the functionality of the Web-site. Phase Four demonstrates how any Web-site development methodology needs to be iterative and utilised in a nonlinear fashion. The Objectives Review could have been carried out during Phase Three and the Wish List re-examined. This would have meant the development process would move back to Phase One.
+
+
+3.15 Evaluation
+
+Before applying the methodology within an organizational context, two experienced developers were consulted for comments and feedback. One of the evaluators is a systems developer for City Bank, and a director of Star Logic Ltd. He has many years experience in systems development and has used methodologies extensively. After reviewing the proposed methodology, the comments were generally very positive, remarking that it was “excellent, both informed and informative with no needless waffle”. Other suggestions made include the following:
+
+• As part of the Objectives Analysis (Phase One, Step Three) include:
+                - Time Analysis to assist with the management of the project.
+                - Training Analysis to assess the cost of training staff to maintain the site
+                - Ongoing Cost Analysis to assess the running costs of the site
+                - Ongoing Maintenance Analysis to assess the frequency of updates and the                            frequency of the Objectives Review (Phase Four, Step Three).
+• As part of Phase Two, supply a prototype or screenshots of the site to be built.
+• Ensure each Phase is signed off with the Client.
+
+
+
+
+3.2 Software Development Life Cycle Model
+The software life cycle typically includes the following: requirements analysis, design, coding, testing, installation and maintenance. In between, there can be a requirement to provide Operations and support activities for the product.
+3.21 Requirements Analysis
+Software organizations provide solutions to customer requirements by developing, emergent and always subject to change.
+Analysis is performed to - To conduct in depth analysis of the proposed project, To evaluate for technical feasibility, To discover how to partition the system, To identify which areas of the requirements need to be elaborated from the customer, To identify the impact of changes to the requirements, To identify which requirements should be allocated to which components.
+3.22 Design and Specifications
+The outcome of requirements analysis is the requirements specification. Using this, the overall design for the intended software is developed.
+Activities in this phase - Perform Architectural Design for the software, Design Database (If applicable), Design User Interfaces, Select or Develop Algorithms (If Applicable), Perform Detailed Design.
+3.23 Coding
+The development process tends to run iteratively through these phases rather than linearly; several models (spiral, waterfall etc.) have been proposed to describe this process.
+Activities in this phase - Create Test Data, Create Source, Generate Object Code, Create Operating Documentation, Plan Integration, Perform Integration.
+
+3.24 Testing 
+The process of using the developed system with the intent to find errors. Defects/flaws/bugs found at this stage will be sent back to the developer for a fix and have to be re-tested. This phase is iterative as long as the bugs are fixed to meet the requirements. 
+Activities in this phase - Plan Verification and Validation, Execute Verification and validation Tasks, Collect and Analyze Metric Data, Plan Testing, Develop Test Requirements, Execute Tests
+3.25 Installation
+The so developed and tested software will finally need to be installed at the client place. Careful planning has to be done to avoid problems to the user after installation is done.
+Activities in this phase - Plan Installation, Distribution of Software, Installation of Software, Accept Software in Operational Environment.
+3.26 Operation and Support
+Support activities are usually performed by the organization that developed the software. Both the parties usually decide on these activities before the system is developed.
+Activities in this phase - Operate the System, Provide Technical Assistance and Consulting, Maintain Support Request Log.
+3.27 Maintenance
+The process does not stop once it is completely implemented and installed at user place; this phase undertakes development of new features, enhancements etc.
+Activities in this phase - Reapplying Software Life Cycle.
+ 
+                                                        Figure3.1 SDLC Model 
+ 
+The model used in this project is “Water Fall Model”.
+
+3.3 System Study and Analysis
+This project is mainly intended for automating this procedure that can help the people the citizens and specially rural area people for important certificates like birth ,death, domicile certificate(in future by our project) by saving their time ,based on this basic operation actually their activity is under two steps the first one is, to maintain the list of citizens and their credit records and the second job is to maintain the individual details and based on the certificate requirements, and make the list of citizens and rural area people area wise, which is more complex task, and here informing is through there nearby center , where as this is also a bit old fashioned task, which can be automated in our proposed system by sending mails to the respective individuals applied for. This proposed system is far advantageous than the existing one in many cases such as retrieving the individual details is easily maintained in a manner that with just one click we can easily attain the details  such as the responsible person contacts and contact details such as address and phone numbers can be maintained. 
+
+
+3.31 Requirement Analysis:
+We are overcoming the difficulty of student details which were manual in the current system and here we generate detailed information about the students which will save our time to inform each and every batch and section and student profile is maintained.
+
+=> Functional Requirements: 
+A student should be able to login to the system through the first page of the application, and mention his required user name and he should get his details which he can view and update it. An administrator can login into his account and he will update the student information. 
+=> Non Functional Requirements:
+The software shall support use of multiple users at a time.
+The database may get crashed at any certain time due to virus or operating system failure. Therefore, it is required to take the database backup.
+
+ 3.32 HARDWARE/ SOFTWARE REQUIREMENTS
+•	Operating System- Android 2.3 and above
+•	Processor Speed- 500 Mhz
+•	RAM- 100 MB
+  
+                 
+        	
+
+
+
+
+
+
+
+
+3.4 Use Case Model
+
+                                                                
+
+3.5 Activity Model
+
+
+ 
+
+
+            
+CHAPTER-4
+RESULTS AND DISCUSSION
+   
+This app is being developed and can be deployed so that the students can benefit by EDRP on their fingertips using their mobile phones instead of access it through their computer system. This app will also help students to keep track of their attendance, notice, their CT marks, search library books and get transaction details.
+
+
+
+
+
+ 
+
+ 
+
+
+
+  
+ 
+ 
+
+ 
+CHAPTER-5
+CONCLUSION AND FUTURE SCOPE
+
+
+
+Educational Resource Planning (EDRP) Android Application can make the access of information by students, teachers and college management easier by making information available at just a click of a button instead of having to use a computer and open the website.
+The future scope may include the expansion and implementation of the Resource Planning concept on an industrial level and making such applications for government departments so as to ease the access of information for government employees and officers alike.
+	
+
+
+ 
+
+
+
+
+
+
+                             REFERENCES
+
+	Project Methodology by Patrick Bickler, LLC.
+	A research study 5, (2004) of Project Design and Methodology.
+	Design And Development Of Android Application by Helia Pienaar , Academic Information Service, University Of Pretoria, South Africa.
+	 developer.android.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
